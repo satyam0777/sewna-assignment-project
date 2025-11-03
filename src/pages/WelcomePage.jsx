@@ -5,15 +5,15 @@ const WelcomePage = () => {
   const navigate = useNavigate();
 
   return (
-    <div className="h-screen w-full flex relative">
+    <div className="min-h-screen w-full flex flex-col md:flex-row relative">
       {/* Logo at top left */}
-      <div className="absolute top-8 left-8 z-50">
+      <div className="absolute top-4 left-4 md:top-8 md:left-8 z-50">
         <Logo />
       </div>
 
       {/* Left Side - Designer section */}
       <div 
-        className="w-1/2 relative bg-sewna-dark flex items-center justify-center cursor-pointer group overflow-hidden transition-all duration-500 hover:w-[55%]"
+        className="w-full md:w-1/2 min-h-[50vh] md:min-h-screen relative bg-sewna-dark flex items-center justify-center cursor-pointer group overflow-hidden transition-all duration-500 md:hover:w-[55%]"
         onClick={() => navigate('/login', { state: { userType: 'designer' } })}
       >
         {/* Background overlay */}
@@ -29,27 +29,27 @@ const WelcomePage = () => {
         <div className="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-amber-900/20 to-transparent z-10"></div>
         
         {/* Content */}
-        <div className="relative z-20 text-center px-12 transform transition-all duration-500 group-hover:scale-105">
+        <div className="relative z-20 text-center px-6 md:px-12 py-8 md:py-0 transform transition-all duration-500 group-hover:scale-105">
 
           {/* Main heading */}
-          <h1 className="text-white text-6xl font-bold mb-6 transition-all duration-500 group-hover:text-sewna-green">
+          <h1 className="text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 md:mb-6 transition-all duration-500 group-hover:text-sewna-green">
             I am a designer
           </h1>
           
-          <p className="text-gray-300 text-lg max-w-md mx-auto opacity-0 group-hover:opacity-100 transition-all duration-700 delay-100">
+          <p className="text-gray-300 text-base md:text-lg max-w-md mx-auto md:opacity-0 group-hover:opacity-100 transition-all duration-700 delay-100">
             Showcase your creative portfolio and connect with clients who value craftsmanship
           </p>
 
           {/* Icon or visual element */}
-          <div className="mt-12 opacity-0 group-hover:opacity-100 transition-all duration-700 delay-200">
-            <svg className="w-16 h-16 mx-auto text-sewna-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <div className="mt-8 md:mt-12 md:opacity-0 group-hover:opacity-100 transition-all duration-700 delay-200">
+            <svg className="w-12 h-12 md:w-16 md:h-16 mx-auto text-sewna-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M12 2L2 7l10 5 10-5-10-5z"/>
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M2 17l10 5 10-5M2 12l10 5 10-5"/>
             </svg>
           </div>
 
           {/* Hover indicator */}
-          <div className="mt-8 opacity-0 group-hover:opacity-100 transition-all duration-500 delay-300">
+          <div className="mt-6 md:mt-8 md:opacity-0 group-hover:opacity-100 transition-all duration-500 delay-300">
             <span className="text-sewna-green text-sm font-medium">Click to enter →</span>
           </div>
         </div>
@@ -60,7 +60,7 @@ const WelcomePage = () => {
 
       {/* Right Side - I need a designer (Light) */}
       <div 
-        className="w-1/2 relative bg-white flex items-center justify-center cursor-pointer group overflow-hidden transition-all duration-500 hover:w-[55%]"
+        className="w-full md:w-1/2 min-h-[50vh] md:min-h-screen relative bg-white flex items-center justify-center cursor-pointer group overflow-hidden transition-all duration-500 md:hover:w-[55%]"
         onClick={() => navigate('/waitlist')}
       >
         {/* Floating design elements - fashion/designer themed */}
@@ -128,25 +128,25 @@ const WelcomePage = () => {
         </div>
 
         {/* Content */}
-        <div className="relative z-20 text-center px-12 transform transition-all duration-500 group-hover:scale-105">
+        <div className="relative z-20 text-center px-6 md:px-12 py-8 md:py-0 transform transition-all duration-500 group-hover:scale-105">
           {/* Main heading */}
-          <h1 className="text-black text-6xl font-bold mb-6 transition-all duration-500 group-hover:text-sewna-green">
+          <h1 className="text-black text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 md:mb-6 transition-all duration-500 group-hover:text-sewna-green">
             I need a designer
           </h1>
           
-          <p className="text-gray-700 text-lg max-w-md mx-auto opacity-0 group-hover:opacity-100 transition-all duration-700 delay-100">
+          <p className="text-gray-700 text-base md:text-lg max-w-md mx-auto md:opacity-0 group-hover:opacity-100 transition-all duration-700 delay-100">
             Discover talented designers and bring your custom tailoring visions to life
           </p>
 
           {/* Icon or visual element */}
-          <div className="mt-12 opacity-0 group-hover:opacity-100 transition-all duration-700 delay-200">
-            <svg className="w-16 h-16 mx-auto text-sewna-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <div className="mt-8 md:mt-12 md:opacity-0 group-hover:opacity-100 transition-all duration-700 delay-200">
+            <svg className="w-12 h-12 md:w-16 md:h-16 mx-auto text-sewna-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
             </svg>
           </div>
 
           {/* Hover indicator */}
-          <div className="mt-8 opacity-0 group-hover:opacity-100 transition-all duration-500 delay-300">
+          <div className="mt-6 md:mt-8 md:opacity-0 group-hover:opacity-100 transition-all duration-500 delay-300">
             <span className="text-sewna-green text-sm font-medium">Click to explore →</span>
           </div>
         </div>
