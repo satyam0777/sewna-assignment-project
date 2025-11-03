@@ -59,7 +59,7 @@ const ExplorePage = () => {
       <div className="max-w-7xl mx-auto px-8 py-12">
         {activeTab === 'trending' && (
           <div>
-            <h2 className="text-2xl font-bold text-gray-900 mb-6">Trending This Week 🔥</h2>
+            <h2 className="text-2xl font-bold text-gray-900 mb-6">Trending This Week </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {trendingDesigners.map(designer => (
                 <div key={designer.id} className="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition-all hover:-translate-y-1">

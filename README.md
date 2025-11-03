@@ -1,12 +1,11 @@
 # seWNa. - Designer Discovery Platform
 
-![seWNa Logo](https://img.shields.io/badge/seWNa-Designer%20Platform-00b67f?style=for-the-badge)
 
 A modern designer discovery platform connecting customers with creative designers. Built with React 19, featuring designer portfolios, custom request submissions, and a complete marketplace experience.
 
 ## 🌐 Live Demo
 
- **[View Live Site](#)** _(Add your Vercel URL after deployment)_
+ **[View Live Site](https://sewna-assignment-project.vercel.app/)** 
 
 ##  Design Philosophy
 
@@ -15,7 +14,6 @@ A modern designer discovery platform connecting customers with creative designer
 - **Accent Color**: Lime Green (#00b67f) - `sewna-green`
 - **Style**: Clean, modern, minimal, soft, confident, warm
 
-##  Features (8 Complete Features - 800% of Requirements!)
 
 ###  For Customers
 - **Designer Discovery** - Browse and filter 6+ talented designers by category (Traditional, Contemporary, Sustainable, Formal, Wedding, Minimalist)
@@ -39,7 +37,7 @@ A modern designer discovery platform connecting customers with creative designer
 - **Modern UI/UX** - Clean interface with smooth animations and hover effects
 - **Reusable Components** - DRY principle applied (eliminated ~470 lines of duplicate code)
 
-## �️ Tech Stack
+##  Tech Stack
 
 - **Frontend Framework**: React 19.1.1
 - **Build Tool**: Vite 7.1.7 (Lightning fast HMR)
@@ -57,7 +55,7 @@ A modern designer discovery platform connecting customers with creative designer
 
 ```bash
 # Clone the repository
-git clone https://github.com/satyam0777/sewna-assignment.git
+git clone https://github.com/satyam0777/sewna-assignment-project
 
 
 # Install dependencies
