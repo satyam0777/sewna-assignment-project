@@ -118,7 +118,7 @@ const DesignerProfilePage = () => {
   ];
 
   const designerInfo = {
-    experience: "3+ years",
+    experience: "1+ years",
     completedOrders: 45,
     responseTime: "Within 24 hours",
     languages: ["Hindi", "English"],
